@@ -1,0 +1,1 @@
+function normalize(s){return s.normalize("NFKC").toLowerCase().replace(/\s/g,"").replace(/−/g,"-").replace(/[×·]/g,"*").replace(/\*\*/g,"^").replace(/\+c$/,"");}function check(answer,accepted){return accepted.some(a=>normalize(a)===normalize(answer));}if(typeof module!=="undefined")module.exports={normalize,check};
