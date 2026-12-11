@@ -1,0 +1,1 @@
+const assert=require("node:assert/strict");const {check}=require("../js/checker");assert(check(" ln(3+sin(x)) + C ",["ln(3+sin(x))"]));assert(check("x**2",["x^2"]));assert(!check("x^3",["x^2"]));assert(!check("",["x"]));console.log("4 checks passed");
